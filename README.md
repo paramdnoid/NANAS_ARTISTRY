@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nana's Artistry
 
-## Getting Started
+Website für **Nana's Artistry** – ein Nähatelier in Ilanz, Graubünden (Schweiz).
 
-First, run the development server:
+Handgemachte Nähkunst: Overalls, Pumphosen, Jacken, Mützen, Pullover und vieles mehr – alles auf Bestellung und ganz nach deiner Wahl.
+
+## Tech-Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Sprache:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **UI-Komponenten:** shadcn/ui + Radix UI
+- **Animationen:** Framer Motion
+- **Icons:** Lucide React
+
+## Entwicklung
 
 ```bash
+# Abhängigkeiten installieren
+npm install
+
+# Dev-Server starten
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Produktions-Build
+npm run build
+
+# Produktions-Server starten
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Projektstruktur
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+app/           → Seiten & Layout (Next.js App Router)
+components/
+  ├── decorative/  → Dekorative SVG-Elemente
+  ├── layout/      → Header & Footer
+  ├── sections/    → Sektionen der Startseite
+  └── ui/          → shadcn/ui Basiskomponenten
+lib/           → Hilfsfunktionen
+public/        → Statische Assets (Bilder, Galerie)
+docs/
+  ├── debug/       → Debug-Screenshots
+  ├── screenshots/ → Website-Screenshots (Playwright)
+  ├── scraping/    → Instagram Scraping-Ergebnisse & Rohdaten
+  └── scripts/     → Scraping-/Hilfs-Skripte
+```
